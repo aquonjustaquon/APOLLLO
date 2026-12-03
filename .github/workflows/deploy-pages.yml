@@ -2,7 +2,7 @@ name: Deploy frontend to GitHub Pages
 
 on:
   push:
-    branches: ['RELEASE/2026.12.00']
+    branches: ['RELEASE/XXXX.XX.XX']
   workflow_dispatch:
 
 permissions:

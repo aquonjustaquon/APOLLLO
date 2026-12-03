@@ -1,0 +1,10 @@
+# Local environment configuration; keep the shared setup example.
+.env
+.env.*
+!.env.example
+
+# TypeScript incremental build metadata.
+*.tsbuildinfo
+
+# macOS filesystem metadata.
+.DS_Store
